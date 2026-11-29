@@ -6,7 +6,9 @@ The QXL.WIN file from WIN_image.zip in the Win_image directory must be written t
 You'll find a Users Guide in the doc directory
 
 The latest and recommended firmware is 3.4 that is a lot faster, supports 90 sprites, 16K sample buffer and video base offset.  
-The latest ROM file for the flash is the one that contains patched JS for 4MB and patched Minerva for microdrive/NET without the screen flickering. 
+The latest ROM file for the flash is the one that contains patched JS QDOS for 4MB and patched Minerva for microdrive/NET without the screen flickering. 
+
+By default the digital sample buffer is 8K for compatibility with existing software, to enable a 16K buffer and make the card more Next KS2/KS3 compatible do a POKE 8388665,1 before executing a Spectrum Next program that uses digital samples. 
 
 
 ![QLion Gold](https://github.com/user-attachments/assets/068718e4-98b5-4f7b-a557-45dae55bf14b)
