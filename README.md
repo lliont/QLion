@@ -12,7 +12,7 @@ By default the digital sample buffer is 8K for compatibility with existing softw
 
 A FAT driver that gives access to the SD card is included in the bin folder. It creates a sda1_ disk device. It loads with lrespr fat_drv_bin. This also adds a Fixexe command that easily adds or changes dataspace value to a executable to fix it if it has lost it.
 
-I made a Norton commander-like file manager that is very simple with no pointer environment requirement and is also available in the bin folder, do a EX qlnc. This utility should work on a standard QL also. If you copy it using the fat driver it doesn't need anything else, if you copy it with another tool it may be need to fix it's dataspace so you can use the Fixexe command explained above, enter fixexe win1_qlnc,1000
+I made a Norton commander-like file manager that is very simple with no pointer environment requirement and is also available in the bin folder, do a EX qlnc. This utility should work on a standard QL also. If you copy it using the fat driver it doesn't need anything else, if you copy it with another tool it may need to fix it's dataspace so you can use the Fixexe command explained above, enter fixexe win1_qlnc,1000
 
  
  
